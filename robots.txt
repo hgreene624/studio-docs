@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+
+# Machine-readable LLM indexes
+# https://hgreene624.github.io/studio-docs/llms.txt
+# https://hgreene624.github.io/studio-docs/llms-full.txt

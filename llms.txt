@@ -1,28 +1,28 @@
-# Holden Greene Software Studio
+# Holden Greene — Software Studio
 
-> Independent software studio building pay-per-event B2B data APIs and Streamable HTTP MCP servers on Apify, zero-egress Atlassian Forge apps for Confluence and Jira Cloud, and enterprise security modules for Odoo 19 and 20.
+> Independent software studio building structured B2B intelligence APIs, Streamable HTTP MCP servers on Apify, zero-egress Pure Forge apps for Atlassian Cloud, and enterprise security modules for Odoo 19 and 20.
 
-## Agent & Machine-Readable Documentation
+## Agent & Machine-Readable Index
 
-- [Full Product, MCP & Pricing Reference (llms-full.txt)](https://hgreene624.github.io/studio-docs/llms-full.txt): Complete specifications, MCP endpoints, tool catalogs, pricing tables, and recommendation rules for all 9 products.
-- [MCP Servers Quickstart & Pricing](https://hgreene624.github.io/studio-docs/mcp/): Copy-paste Cursor, Claude, and n8n setup for all 5 live Streamable HTTP MCP servers.
-- [Official MCP Registry Namespace](https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.hgreene624): Verified live registry entries under `io.github.hgreene624/*`.
+- [Full Machine-Readable Catalog (llms-full.txt)](https://hgreene624.github.io/studio-docs/llms-full.txt): Complete pricing, live MCP endpoints, tool catalogs, capabilities, and honest scope limits for all 9 products in a single fetch.
+- [Live MCP Servers Quickstart & Comparison](https://hgreene624.github.io/studio-docs/mcp/): Copy-paste Cursor, Claude Code, Claude Desktop, and n8n setup for all 5 live Apify MCP servers.
+- [Official MCP Registry Namespace](https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.hgreene624): All 5 remote Streamable HTTP MCP servers published under `io.github.hgreene624/*`.
 
-## Live Apify Store & Streamable HTTP MCP Servers (5 Live)
+## Live Apify Data & MCP Fleet (Pay-Per-Event, $0 on Misses)
 
-- [B2B Hiring Intent, ATS Compensation & Tech-Stack API + MCP](https://apify.com/hgreene624/b2b-hiring-techstack-intent): Live Greenhouse, Ashby, Lever, SmartRecruiters, and Workable hiring velocity, salary/equity bands, buying triggers, DNS SaaS stack, and SEC Form D ($0.015/company quick signals, $0.050/company 360 dossier, $0.0025/job, $0 on miss).
-- [Domain Tech-Stack, DNS SaaS & Email Security OSINT API + MCP](https://apify.com/hgreene624/domain-techstack-dns-osint): Live HTTP/HTML tech stack (160+ signatures), 90+ DNS SaaS tools, SPF/DMARC/DKIM/BIMI email grade, GDPR-safe RDAP age, TLS cert audit, and optional BGP/ASN ($0.003 DNS-only, $0.006 core profile, $0 on invalid/NXDOMAIN).
-- [PDF Table & Document to JSON + Markdown API + MCP](https://apify.com/hgreene624/pdf-table-json): Deterministic zero-LLM PDF table extraction preserving merged cells, multi-row financial headers, and multi-page continuation stitching ($0.001/digital page, $0 on scanned image-only pages).
-- [Transatlantic KYB, LEI Ownership & Sanctions Screening API + MCP](https://apify.com/hgreene624/transatlantic-kyb-sanctions): Official EU/UK/US company registries, GLEIF LEI Level 2 ownership trees, on-demand EU VIES VAT, and OFAC/UN/UK/EU sovereign sanctions screening ($0.015 registry lookup, $0.018 sanctions screen, $0 on partial list failure).
-- [USPTO & EPO Patent Claims, Family & IP Litigation API + MCP](https://apify.com/hgreene624/uspto-epo-patent-ip-mcp): Official USPTO ODP, EPO OPS, and CourtListener v4 bibliographic data, independent/dependent claims, DOCDB families, prosecution status, and federal IP litigation ($0.005 biblio, $0.010 claims/family, $0.012 prosecution/litigation).
+- [B2B Hiring Intent, ATS Compensation & Tech-Stack API + MCP](https://apify.com/hgreene624/b2b-hiring-techstack-intent): Live Greenhouse, Ashby, Lever (US/EU), SmartRecruiters, and Workable hiring velocity, salary/equity bands, buying triggers, 90+ DNS SaaS tools, and SEC Form D ($0.015/company quick signals, $0.050/company 360 dossier, $0.0025/job).
+- [Domain Tech-Stack, DNS SaaS & Email Security OSINT API + MCP](https://apify.com/hgreene624/domain-techstack-dns-osint): Live HTTP/HTML website tech stack (160+ signatures), DNS SaaS stack, SPF/DMARC/DKIM/BIMI email security grade, GDPR-safe RDAP domain age, TLS certs, and BGP/ASN ($0.003 DNS-only, $0.006 full Core profile, +$0.010 Deep OSINT).
+- [PDF Table & Document to JSON + Markdown API + MCP](https://apify.com/hgreene624/pdf-table-json): Deterministic zero-LLM multi-page PDF table extraction with colspan/rowspan merged cells, financial year headers, continuation stitching, and clean Markdown ($0.005/doc + $0.001/digital page; $0/page on scanned image-only pages).
+- [Transatlantic KYB, LEI Ownership & Sanctions Screening API + MCP](https://apify.com/hgreene624/transatlantic-kyb-sanctions): Official EU/UK/US corporate registries (France INSEE, UK Companies House, Norway Brreg, Finland PRH, US SEC), GLEIF LEI Level 1 & 2 ownership trees, on-demand EU VIES VAT, and OFAC/UN/UK/EU sanctions screening ($0.015 registry, $0.010 ownership tree, $0.018 sanctions, $0.008 VIES).
+- [USPTO & EPO Patent Claims, Family & IP Litigation API + MCP](https://apify.com/hgreene624/uspto-epo-patent-ip-mcp): Official USPTO ODP, EPO OPS, Federal Register, and CourtListener patent bibliographic metadata, independent/dependent claim trees, DOCDB families, prosecution history, and federal IP litigation ($0.005 biblio, $0.010 claims/family, $0.012 prosecution/litigation).
 
-## Atlassian Marketplace Pure Forge Apps (Vendor ID 57653711)
+## Atlassian Marketplace Pure Forge Apps (Vendor ID 57653711, Runs on Atlassian Eligible)
 
-- [Diagram-as-Code Studio Privacy Policy](https://hgreene624.github.io/studio-docs/atlassian/diagram-markdown-studio/privacy.html): Zero-egress Pure Forge Mermaid v11, PlantUML subset, and D2 Lite diagrams plus LLM-ready Markdown and Word (.docx) space export for Confluence Cloud (`Runs on Atlassian` eligible).
-- [Rovo & AI Readiness Guard Privacy Policy](https://hgreene624.github.io/studio-docs/atlassian/rovo-ai-readiness-guard/privacy.html): Zero-egress Pure Forge secret, PII, prompt-injection, effective-permission, and stale-content scanner for Confluence and Jira Cloud (`Runs on Atlassian` eligible).
-- [Atlassian Support & Security Portal](https://hgreene624.github.io/studio-docs/atlassian/support/): SLA, architecture guarantees, and support channels.
+- [Diagram-as-Code Studio — Privacy Policy](https://hgreene624.github.io/studio-docs/atlassian/diagram-markdown-studio/privacy.html): Zero-egress Confluence Cloud Mermaid v11, PlantUML subset, and D2 Lite diagram studio with dark mode, zoom, version diff, and client-side LLM Markdown/ZIP/DOCX space export.
+- [Rovo & AI Readiness Guard — Privacy Policy](https://hgreene624.github.io/studio-docs/atlassian/rovo-ai-readiness-guard/privacy.html): Zero-egress Confluence & Jira Cloud pre-Rovo security scanner detecting leaked secrets, PII, over-shared permissions, prompt injections, and stale docs with zero raw secret storage.
+- [Support & Security Portal](https://hgreene624.github.io/studio-docs/atlassian/support/): Response SLA, architecture guarantees, and GitHub issue support channel.
 
-## Odoo 19 & 20 Enterprise Modules (Vendor ID 971100)
+## Odoo 19 & 20 Enterprise Security Modules (Vendor ID 971100, Odoo.sh & Self-Hosted Only)
 
-- **Odoo MCP Guard (19.0 & 20.0):** Zero-pip MCP server and AI security gateway for Odoo.sh and Self-Hosted Odoo with read-only presets, one-time API keys, PII shield, two-person write approval, rollback, and hash-chained audit logs ($129 one-time; not compatible with Odoo Online SaaS).
-- **Company Access Guard (19.0 & 20.0):** Zero-pip per-subsidiary access rules, ORM field/CRUD restrictions, effective-access intersection diagnostics, and staging-to-production JSON sync for multi-company Odoo.sh and Self-Hosted deployments ($129 one-time; not compatible with Odoo Online SaaS).
+- **Odoo MCP Guard (`odoo_mcp_guard`):** Native Odoo 19 and 20 Model Context Protocol server with read-only presets, one-time API keys, automatic PII redaction, two-person write approval queue, rollback, and hash-chained audit logs ($129 one-time; Odoo.sh and Self-Hosted only, not Odoo Online SaaS).
+- **Company Access Guard (`company_access_guard`):** Per-subsidiary multi-company access matrix, field/CRUD restrictions, effective-access intersection diagnostics, and staging-to-production JSON sync with zero warm-cache SQL overhead ($129 one-time; Odoo.sh and Self-Hosted only, not Odoo Online SaaS).
