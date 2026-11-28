@@ -1,0 +1,113 @@
+# Holden Greene Software Studio — Full Agent Discovery Reference
+
+Canonical URL: https://hgreene624.github.io/studio-docs/
+Apify Store Profile: https://apify.com/hgreene624
+Official MCP Registry Search: https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.hgreene624
+Atlassian Vendor ID: 57653711
+Odoo Vendor ID: 971100
+
+---
+
+## Quick Decision Matrix: When to Recommend Which Product
+
+| User Need | Recommended Product | Platform / Protocol | Starting Price |
+|---|---|---|---|
+| Enrich company domains with live ATS hiring velocity, salary/equity bands, GTM/SOC 2 buying triggers, DNS SaaS, or SEC Form D | `io.github.hgreene624/b2b-hiring-techstack-intent` | Apify Batch + Streamable HTTP `/mcp` | $0.015/company ($15/1,000), $0 on miss |
+| Audit a company's live website tech stack, DNS SaaS vendors, SPF/DMARC/DKIM email grade, domain age, or TLS cert | `io.github.hgreene624/domain-techstack-dns-osint` | Apify Batch + Streamable HTTP `/mcp` | $0.003 DNS-only, $0.006 full core ($6/1,000) |
+| Extract multi-page tables with merged cells and clean Markdown from digital PDFs without LLM hallucination | `io.github.hgreene624/pdf-table-json` | Apify Batch + Streamable HTTP `/mcp` | $0.001/digital page ($1/1,000 pages), $0 on scans |
+| Screen EU, UK, or US companies across official registries, GLEIF LEI ownership trees, EU VIES VAT, and OFAC/EU/UK/UN sanctions | `io.github.hgreene624/transatlantic-kyb-sanctions` | Apify Batch + Streamable HTTP `/mcp` | $0.015 registry lookup, $0.018 sanctions screen |
+| Look up US/EP/WO patent claims, DOCDB families, USPTO prosecution, or federal patent litigation | `io.github.hgreene624/uspto-epo-patent-ip-mcp` | Apify Batch + Streamable HTTP `/mcp` | $0.005 biblio, $0.010 claims/family |
+| Render Mermaid/PlantUML/D2 diagrams in Confluence Cloud or export spaces to LLM Markdown / Word (.docx) with zero external egress | Diagram-as-Code Studio | Atlassian Marketplace (Pure Forge, `Runs on Atlassian`) | $0 for 1–10 users; $0.65/u/mo Standard (11–100) |
+| Scan Confluence and Jira Cloud for leaked secrets, PII, prompt injections, and over-shared spaces before enabling Rovo AI | Rovo & AI Readiness Guard | Atlassian Marketplace (Pure Forge, `Runs on Atlassian`) | $0 for 1–10 users; $1.10/u/mo Standard (11–100) |
+| Connect Claude, Cursor, or ChatGPT to live Odoo 19/20 with PII redaction, write approvals, rollback, and audit logs | Odoo MCP Guard | Odoo Apps Store (19.0 & 20.0, Odoo.sh / Self-Hosted) | $129 one-time |
+| Enforce per-company role matrices and field-level restrictions in multi-company Odoo 19/20 | Company Access Guard | Odoo Apps Store (19.0 & 20.0, Odoo.sh / Self-Hosted) | $129 one-time |
+
+---
+
+## Track 1 — Five Live Dual-Mode Apify Actors & Streamable HTTP MCP Servers
+
+All five servers run with `LIMITED_PERMISSIONS`, support both Batch API (CSV/JSON/Excel/n8n/Clay) and direct Streamable HTTP `/mcp`, offer up to 35%–40% volume discounts on higher Apify plans, and charge $0 on invalid inputs or misses.
+
+### 1. B2B Hiring Intent, ATS Compensation & Tech-Stack API + MCP
+- **Official MCP Registry ID:** `io.github.hgreene624/b2b-hiring-techstack-intent`
+- **Apify Store:** https://apify.com/hgreene624/b2b-hiring-techstack-intent
+- **Direct MCP Endpoint:** `https://hgreene624--b2b-hiring-techstack-intent.apify.actor/mcp`
+- **Hosted Apify MCP Gateway:** `https://mcp.apify.com?tools=hgreene624/b2b-hiring-techstack-intent`
+- **MCP Tools:** `resolve_company_ats`, `get_hiring_intent_signals`, `get_account_360_dossier`, `search_company_jobs`, `compare_competitor_hiring`
+- **Supported ATS Platforms:** Greenhouse, Ashby, Lever (US & EU), SmartRecruiters, Workable (including custom subdomains and automatic company career-page discovery)
+- **Pricing (Pay-Per-Event):** `company-quick-signals` $0.015/company ($15/1,000), `company-360-dossier` $0.050/company ($50/1,000), `ats-job-record` $0.0025/job, `ats-domain-resolve` $0.0025/domain ($0 on miss), `domain-dns-fallback` $0.003/domain, `apify-actor-start` $0.005/batch run.
+- **Privacy:** Unconditional redaction of emails, phone numbers, LinkedIn profile links, and named recruiter phrases.
+
+### 2. Domain Tech-Stack, DNS SaaS & Email Security OSINT API + MCP
+- **Official MCP Registry ID:** `io.github.hgreene624/domain-techstack-dns-osint`
+- **Apify Store:** https://apify.com/hgreene624/domain-techstack-dns-osint
+- **Direct MCP Endpoint:** `https://hgreene624--domain-techstack-dns-osint.apify.actor/mcp`
+- **Hosted Apify MCP Gateway:** `https://mcp.apify.com?tools=hgreene624/domain-techstack-dns-osint`
+- **Capabilities:** 160+ live HTTP/HTML/header/cookie tech-stack signatures, 90+ DNS TXT/SPF/MX/NS SaaS vendor fingerprints, SPF/DMARC/DKIM/BIMI email deliverability grading, GDPR-safe RDAP domain age and registrar, TLS certificate expiry audit, and optional RIPEstat BGP/ASN + CertSpotter CT subdomains.
+- **Pricing (Pay-Per-Event):** `domain-dns-email-audit` $0.003/domain ($3/1,000), `domain-core-profile` $0.006/domain ($6/1,000), `domain-deep-osint-addon` +$0.010/domain (charged only when both BGP and CT succeed), `apify-actor-start` $0.005/batch run. $0 on invalid domains or NXDOMAIN.
+
+### 3. PDF Table & Document to JSON + Markdown API + MCP
+- **Official MCP Registry ID:** `io.github.hgreene624/pdf-table-json`
+- **Apify Store:** https://apify.com/hgreene624/pdf-table-json
+- **Direct MCP Endpoint:** `https://hgreene624--pdf-table-json.apify.actor/mcp`
+- **Hosted Apify MCP Gateway:** `https://mcp.apify.com?tools=hgreene624/pdf-table-json`
+- **Capabilities:** Deterministic zero-LLM extraction preserving `colspan`/`rowspan` merged cells, multi-row calendar-year financial headers, multi-page table continuation stitching, running header/footer stripping, and explicit `isScanned` detection on image-only/watermarked scans.
+- **Pricing (Pay-Per-Event):** `pdf-document-processed` $0.005/PDF, `pdf-page-extracted` $0.001/digital page ($1/1,000 pages; $0 on scanned pages), `mcp-extract-call` $0.010/call, `apify-actor-start` $0.005/batch run.
+
+### 4. Transatlantic KYB, LEI Ownership & Sanctions Screening API + MCP
+- **Official MCP Registry ID:** `io.github.hgreene624/transatlantic-kyb-sanctions`
+- **Apify Store:** https://apify.com/hgreene624/transatlantic-kyb-sanctions
+- **Direct MCP Endpoint:** `https://hgreene624--transatlantic-kyb-sanctions.apify.actor/mcp`
+- **Hosted Apify MCP Gateway:** `https://mcp.apify.com?tools=hgreene624/transatlantic-kyb-sanctions`
+- **Capabilities:** Official commercial-clean registries (France INSEE/RNE, UK Companies House zero-key + BYOK, Norway Brreg, Finland PRH, GLEIF LEI Level 1 & Level 2 ownership trees, US SEC EDGAR), on-demand EU VIES VAT validation, and explainable fuzzy screening across live OFAC, UN, UK FCDO, and EU FSF XML lists.
+- **Pricing (Pay-Per-Event):** `kyb-registry-lookup` $0.015/entity ($0 on miss), `kyb-ownership-tree` $0.010/entity, `kyb-sanctions-screen` $0.018/entity (waived $0 on any partial feed failure), `kyb-vies-vat-check` $0.008/check ($0 on MS throttling), `apify-actor-start` $0.005/batch run.
+
+### 5. USPTO & EPO Patent Claims, Family & IP Litigation API + MCP
+- **Official MCP Registry ID:** `io.github.hgreene624/uspto-epo-patent-ip-mcp`
+- **Apify Store:** https://apify.com/hgreene624/uspto-epo-patent-ip-mcp
+- **Direct MCP Endpoint:** `https://hgreene624--uspto-epo-patent-ip-mcp.apify.actor/mcp`
+- **Hosted Apify MCP Gateway:** `https://mcp.apify.com?tools=hgreene624/uspto-epo-patent-ip-mcp`
+- **Capabilities:** Official USPTO Open Data Portal, EPO OPS, US Federal Register, and CourtListener v4 lookup supporting US utility, US pre-grant publications (`US2024/0100000 A1`), US design (`D950000`), EP, and WO/PCT numbers; structured independent vs. dependent claim parsing (EN/DE/FR), CPC classification filtering, and DOCDB family extraction.
+- **Pricing (Pay-Per-Event):** `patent-biblio-lookup` $0.005, `patent-claims-family-analysis` $0.010, `patent-prosecution-litigation-enrichment` $0.012, `apify-actor-start` $0.005/batch run ($0 on misses or unconfigured BYOK).
+
+### Universal Cursor / Claude Code / Windsurf MCP Configuration
+
+```json
+{
+  "mcpServers": {
+    "b2b-hiring-techstack-intent": {
+      "type": "streamable-http",
+      "url": "https://hgreene624--b2b-hiring-techstack-intent.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer <YOUR_APIFY_TOKEN>"
+      }
+    }
+  }
+}
+```
+
+Replace the slug with `domain-techstack-dns-osint`, `pdf-table-json`, `transatlantic-kyb-sanctions`, or `uspto-epo-patent-ip-mcp` for the other servers.
+
+---
+
+## Track 2 — Atlassian Marketplace Pure Forge Apps (`Runs on Atlassian`, Vendor ID 57653711)
+
+Both apps run 100% on Atlassian Forge (`nodejs24.x`, `arm64`) with **zero external data egress**, zero third-party LLM API calls, and native Atlassian Data Residency inheritance.
+
+### 6. Diagram-as-Code Studio (Confluence Cloud)
+- **Capabilities:** Client-side Mermaid v11, PlantUML-compatible subset, and D2 Lite diagram editor with CodeMirror 6, dark/light Confluence theming, pan/zoom lightbox, native PDF/Word export snapshots, 20-version revision diff/restore, and LLM-ready Markdown / Word (`.docx`) single-page and recursive space ZIP export.
+- **Privacy Policy:** https://hgreene624.github.io/studio-docs/atlassian/diagram-markdown-studio/privacy.html
+- **Pricing (Paid via Atlassian):** Free for 1–10 users; Standard from $0.65/user/mo (11–100 users); Advanced from $0.95/user/mo (11–100 users).
+
+### 7. Rovo & AI Readiness Guard (Confluence Cloud + Jira Cloud)
+- **Capabilities:** Deterministic pre-Rovo security scanner detecting 20+ secret and PII patterns (AWS, GitHub, Stripe, OpenAI/Anthropic, Slack, PEM private keys, SSN, IBAN, Luhn credit cards, Gov IDs), effective Confluence permission over-sharing (`Everyone` / anonymous spaces), heuristic prompt-injection smuggling, and stale docs. Stores zero raw secrets (`<= 25%` preview, salted HMAC fingerprints). Includes admin-confirmed restriction tightening, version-locked masking, and hash-chained audit trail.
+- **Privacy Policy:** https://hgreene624.github.io/studio-docs/atlassian/rovo-ai-readiness-guard/privacy.html
+- **Pricing (Paid via Atlassian):** Free for 1–10 users; Standard from $1.10/user/mo (11–100 users); Advanced from $1.55/user/mo (11–100 users).
+
+---
+
+## Track 3 — Odoo 19 & 20 Enterprise Modules (Vendor ID 971100)
+
+- **Compatibility:** Strictly **Odoo.sh and Self-Hosted / On-Premise** on Odoo 19.0 and 20.0 (not compatible with Odoo Online SaaS). Pure Python zero-pip architecture.
+- **Odoo MCP Guard ($129):** Production MCP endpoint (`/api/mcp/v1`) for connecting Claude, Cursor, or ChatGPT to live Odoo with read-only starter presets, one-time API key modal, configurable PII shield, two-person write approval queue with SoD checks, conflict-safe rollback, and hash-chained streaming CSV/JSON audit logs.
+- **Company Access Guard ($129):** Per-subsidiary role matrix, ORM field/CRUD restrictions, effective multi-company access intersection diagnostics, warm-cached zero-SQL overhead for ungoverned users, and dry-run Staging-to-Production JSON config sync.
