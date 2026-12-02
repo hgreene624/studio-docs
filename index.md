@@ -6,21 +6,21 @@ For AI agents and automated tools: [llms.txt](./llms.txt) | [llms-full.txt](./ll
 
 ## Apify Data & MCP Fleet (Live & Public)
 
-Five dual-mode Batch and Streamable HTTP `/mcp` Actors published on [Apify Store](https://apify.com/hgreene624) and the [Official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.hgreene624):
+Five dual-mode Batch and Streamable HTTP `/mcp` Actors published on [Apify Store](https://apify.com/hgreene624), the Official MCP Registry (`io.github.hgreene624/*`), and Glama Connectors:
 
-- **[B2B Hiring Intent, ATS Compensation & Tech-Stack API + MCP](https://apify.com/hgreene624/b2b-hiring-techstack-intent)** — Live Greenhouse, Ashby, Lever, SmartRecruiters, and Workable hiring velocity, salary/equity bands, buying triggers, DNS SaaS stack, and SEC Form D.
-- **[Domain Tech-Stack, DNS SaaS & Email Security OSINT API + MCP](https://apify.com/hgreene624/domain-techstack-dns-osint)** — Live HTTP tech stack (160+ signatures), 90+ DNS SaaS tools, SPF/DMARC/DKIM grades, GDPR-safe RDAP age, TLS certs, and BGP/ASN.
-- **[PDF Table & Document to JSON + Markdown API + MCP](https://apify.com/hgreene624/pdf-table-json)** — Zero-LLM deterministic multi-page PDF table extraction with merged cells, financial headers, and clean Markdown.
-- **[Transatlantic KYB, LEI Ownership & Sanctions API + MCP](https://apify.com/hgreene624/transatlantic-kyb-sanctions)** — EU/UK/US corporate registries, GLEIF LEI ownership trees, EU VIES VAT, and OFAC/UN/UK/EU sanctions screening.
-- **[USPTO & EPO Patent Claims, Family & IP Litigation API + MCP](https://apify.com/hgreene624/uspto-epo-patent-ip-mcp)** — Official USPTO ODP, EPO OPS, Federal Register, and CourtListener patent claims, DOCDB families, and IP litigation.
+- **[Greenhouse, Lever & Ashby Jobs API with Salary Data + MCP](https://apify.com/hgreene624/b2b-hiring-techstack-intent)** ([Glama Connector](https://glama.ai/mcp/connectors/io.github.hgreene624/b2b-hiring-techstack-intent)) — Live Greenhouse, Ashby, Lever, SmartRecruiters, and Workable hiring velocity, salary/equity bands, buying triggers, DNS SaaS stack, and SEC Form D.
+- **[Website Tech Stack Detector, DNS & Email Auth API + MCP](https://apify.com/hgreene624/domain-techstack-dns-osint)** ([Glama Connector](https://glama.ai/mcp/connectors/io.github.hgreene624/domain-techstack-dns-osint)) — Live HTTP tech stack (160+ signatures), 65+ DNS SaaS tools, SPF/DMARC/DKIM/BIMI grades, GDPR-safe RDAP age, TLS certs, and BGP/ASN.
+- **[PDF Table Extractor — PDF Tables to JSON, CSV & Markdown + MCP](https://apify.com/hgreene624/pdf-table-json)** ([Glama Connector](https://glama.ai/mcp/connectors/io.github.hgreene624/pdf-table-json)) — Zero-LLM deterministic multi-page PDF table extraction with merged cells, financial headers, CSV, and clean Markdown.
+- **[KYB Company Registry, GLEIF LEI & OFAC Sanctions Screening MCP](https://apify.com/hgreene624/transatlantic-kyb-sanctions)** ([Glama Connector](https://glama.ai/mcp/connectors/io.github.hgreene624/transatlantic-kyb-sanctions)) — EU/UK/US official corporate registries, GLEIF LEI ownership trees, EU VIES VAT, and OFAC/UN/UK/EU sanctions screening.
+- **[USPTO & EPO Patent Search, Claims, Family & IP Litigation MCP](https://apify.com/hgreene624/uspto-epo-patent-ip-mcp)** ([Glama Connector](https://glama.ai/mcp/connectors/io.github.hgreene624/uspto-epo-patent-ip-mcp)) — Live non-BYOK official USPTO ODP, EPO OPS, Federal Register, and CourtListener patent search, claims, DOCDB families, and IP litigation.
 
 ## Live Demos
 
 Short looping demos using each Actor's documented sample output (illustrative, not live data).
 
-- **[PDF Table & Document to JSON + MCP](https://apify.com/hgreene624/pdf-table-json):** merged-cell and multi-page table extraction.
+- **[PDF Table Extractor — PDF Tables to JSON, CSV & Markdown + MCP](https://apify.com/hgreene624/pdf-table-json):** merged-cell and multi-page table extraction.
   ![PDF Table to JSON demo](./assets/apify/demos/pdf-table-json-demo.gif)
-- **[USPTO & EPO Patent Claims, Family & IP Litigation MCP](https://apify.com/hgreene624/uspto-epo-patent-ip-mcp):** patent number to claims, DOCDB family and legal status.
+- **[USPTO & EPO Patent Search, Claims, Family & IP Litigation MCP](https://apify.com/hgreene624/uspto-epo-patent-ip-mcp):** patent number to claims, DOCDB family and legal status.
   ![Patent MCP demo](./assets/apify/demos/uspto-epo-patent-ip-mcp-demo.gif)
 
 ## Atlassian Marketplace Apps (Vendor ID `57653711`)
@@ -33,7 +33,7 @@ Short looping demos using each Actor's documented sample output (illustrative, n
 
 ## Odoo 19 & 20 Enterprise Security Modules (Vendor ID `971100`)
 
-Zero-pip clean-room modules for **Odoo.sh and Self-Hosted / On-Premise** deployments:
+Zero-pip clean-room modules live on the Odoo Apps Store for **Odoo.sh and Self-Hosted / On-Premise** deployments:
 
-- **Odoo MCP Guard (`odoo_mcp_guard`):** Native Odoo 19 and 20 MCP server with read-only presets, one-time API keys, PII shield, two-person write approval queue, rollback, and hash-chained audit logs.
-- **Company Access Guard (`company_access_guard`):** Multi-company access matrix, field/CRUD restrictions, effective-access intersection diagnostics, and staging-to-production JSON sync.
+- **Odoo MCP Security Guard (`odoo_mcp_guard`):** Native Odoo 19 and 20 MCP server with read-only presets, one-time API keys, PII shield, two-person write approval queue, rollback, and hash-chained audit logs. Live on Odoo Apps Store: [Odoo 19.0](https://apps.odoo.com/apps/modules/19.0/odoo_mcp_guard) | [Odoo 20.0](https://apps.odoo.com/apps/modules/20.0/odoo_mcp_guard)
+- **Company Access Guard (`company_access_guard`):** Multi-company access matrix, field/CRUD restrictions, effective-access intersection diagnostics, and staging-to-production JSON sync. Live on Odoo Apps Store: [Odoo 19.0](https://apps.odoo.com/apps/modules/19.0/company_access_guard) | [Odoo 20.0](https://apps.odoo.com/apps/modules/20.0/company_access_guard)
