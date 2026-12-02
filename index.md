@@ -14,6 +14,15 @@ Five dual-mode Batch and Streamable HTTP `/mcp` Actors published on [Apify Store
 - **[Transatlantic KYB, LEI Ownership & Sanctions API + MCP](https://apify.com/hgreene624/transatlantic-kyb-sanctions)** — EU/UK/US corporate registries, GLEIF LEI ownership trees, EU VIES VAT, and OFAC/UN/UK/EU sanctions screening.
 - **[USPTO & EPO Patent Claims, Family & IP Litigation API + MCP](https://apify.com/hgreene624/uspto-epo-patent-ip-mcp)** — Official USPTO ODP, EPO OPS, Federal Register, and CourtListener patent claims, DOCDB families, and IP litigation.
 
+## Live Demos
+
+Short looping demos using each Actor's documented sample output (illustrative, not live data).
+
+- **[PDF Table & Document to JSON + MCP](https://apify.com/hgreene624/pdf-table-json):** merged-cell and multi-page table extraction.
+  ![PDF Table to JSON demo](./assets/apify/demos/pdf-table-json-demo.gif)
+- **[USPTO & EPO Patent Claims, Family & IP Litigation MCP](https://apify.com/hgreene624/uspto-epo-patent-ip-mcp):** patent number to claims, DOCDB family and legal status.
+  ![Patent MCP demo](./assets/apify/demos/uspto-epo-patent-ip-mcp-demo.gif)
+
 ## Atlassian Marketplace Apps (Vendor ID `57653711`)
 
 100% Pure Atlassian Forge (`Runs on Atlassian` eligible, zero external egress, free for 1–10 users):
