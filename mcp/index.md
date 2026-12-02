@@ -1,16 +1,26 @@
 # Live MCP Servers — Quickstart & Comparison (`hgreene624`)
 
-Five production Streamable HTTP Model Context Protocol (`/mcp`) servers running on Apify with `LIMITED_PERMISSIONS`, Pay-Per-Event pricing, tier volume discounts, and `$0` charged on invalid inputs or unresolved misses. All five are published in the [Official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.hgreene624).
+Five production Streamable HTTP Model Context Protocol (`/mcp`) servers running on Apify with `LIMITED_PERMISSIONS`, Pay-Per-Event pricing, tier volume discounts, and `$0` charged on invalid inputs or unresolved misses. All five are published in the Official MCP Registry (`io.github.hgreene624/*`) and verified on Glama Connectors.
 
 ## Server Catalog
 
-| Server | Primary Use Case | Base Price | Store Page | Direct MCP Endpoint |
+| Server | Primary Use Case | Base Price | Store & Glama | Direct MCP Endpoint |
 |---|---|---:|---|---|
-| **B2B Hiring Intent & ATS Comp** | Live Greenhouse, Ashby, Lever, SmartRecruiters, Workable velocity, salaries, buying triggers, DNS SaaS & SEC Form D | $0.015 / co | [Apify Store](https://apify.com/hgreene624/b2b-hiring-techstack-intent) | `https://hgreene624--b2b-hiring-techstack-intent.apify.actor/mcp` |
-| **Domain Tech-Stack & DNS OSINT** | 160+ live web tech signatures, 90+ DNS SaaS tools, SPF/DMARC grade, RDAP age, TLS & BGP/ASN | $0.006 / domain | [Apify Store](https://apify.com/hgreene624/domain-techstack-dns-osint) | `https://hgreene624--domain-techstack-dns-osint.apify.actor/mcp` |
-| **PDF Table & Document to JSON** | Zero-LLM deterministic multi-page PDF table extraction with merged cells & Markdown | $0.005 + $0.001/pg | [Apify Store](https://apify.com/hgreene624/pdf-table-json) | `https://hgreene624--pdf-table-json.apify.actor/mcp` |
-| **Transatlantic KYB & Sanctions** | EU/UK/US company registries, GLEIF LEI ownership trees, EU VIES VAT & OFAC/UN/UK/EU sanctions | $0.015 / lookup | [Apify Store](https://apify.com/hgreene624/transatlantic-kyb-sanctions) | `https://hgreene624--transatlantic-kyb-sanctions.apify.actor/mcp` |
-| **USPTO & EPO Patent / IP Intel** | Official USPTO ODP, EPO OPS & CourtListener patent claims, DOCDB families & IP litigation | $0.005 / lookup | [Apify Store](https://apify.com/hgreene624/uspto-epo-patent-ip-mcp) | `https://hgreene624--uspto-epo-patent-ip-mcp.apify.actor/mcp` |
+| **Greenhouse, Lever & Ashby Jobs API + MCP** | Live Greenhouse, Ashby, Lever, SmartRecruiters, Workable velocity, salaries, buying triggers, DNS SaaS & SEC Form D | $0.015 / co | [Apify Store](https://apify.com/hgreene624/b2b-hiring-techstack-intent) · [Glama](https://glama.ai/mcp/connectors/io.github.hgreene624/b2b-hiring-techstack-intent) | `https://hgreene624--b2b-hiring-techstack-intent.apify.actor/mcp` |
+| **Website Tech Stack & DNS OSINT MCP** | 160+ live web tech signatures, 65+ DNS SaaS tools, SPF/DMARC/BIMI grade, RDAP age, TLS & BGP/ASN | $0.006 / domain | [Apify Store](https://apify.com/hgreene624/domain-techstack-dns-osint) · [Glama](https://glama.ai/mcp/connectors/io.github.hgreene624/domain-techstack-dns-osint) | `https://hgreene624--domain-techstack-dns-osint.apify.actor/mcp` |
+| **PDF Table Extractor to JSON, CSV & Markdown MCP** | Zero-LLM deterministic multi-page PDF table extraction with merged cells, CSV & Markdown | $0.005 + $0.001/pg | [Apify Store](https://apify.com/hgreene624/pdf-table-json) · [Glama](https://glama.ai/mcp/connectors/io.github.hgreene624/pdf-table-json) | `https://hgreene624--pdf-table-json.apify.actor/mcp` |
+| **KYB Company Registry, GLEIF LEI & OFAC Sanctions MCP** | EU/UK/US company registries, GLEIF LEI ownership trees, EU VIES VAT & OFAC/UN/UK/EU sanctions | $0.015 / lookup | [Apify Store](https://apify.com/hgreene624/transatlantic-kyb-sanctions) · [Glama](https://glama.ai/mcp/connectors/io.github.hgreene624/transatlantic-kyb-sanctions) | `https://hgreene624--transatlantic-kyb-sanctions.apify.actor/mcp` |
+| **USPTO & EPO Patent Search & IP Litigation MCP** | Live non-BYOK USPTO ODP, EPO OPS & CourtListener patent search, claims, DOCDB families & IP litigation | $0.005 / lookup | [Apify Store](https://apify.com/hgreene624/uspto-epo-patent-ip-mcp) · [Glama](https://glama.ai/mcp/connectors/io.github.hgreene624/uspto-epo-patent-ip-mcp) | `https://hgreene624--uspto-epo-patent-ip-mcp.apify.actor/mcp` |
+
+## Glama Connector Quality Badges
+
+Inspect tool definitions and live endpoint health on Glama Connectors:
+
+- [![B2B Hiring Intent MCP connector](https://glama.ai/mcp/connectors/io.github.hgreene624/b2b-hiring-techstack-intent/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.hgreene624/b2b-hiring-techstack-intent) — [Greenhouse, Lever & Ashby Jobs API + MCP](https://glama.ai/mcp/connectors/io.github.hgreene624/b2b-hiring-techstack-intent)
+- [![Domain Tech-Stack OSINT MCP connector](https://glama.ai/mcp/connectors/io.github.hgreene624/domain-techstack-dns-osint/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.hgreene624/domain-techstack-dns-osint) — [Website Tech Stack & DNS OSINT MCP](https://glama.ai/mcp/connectors/io.github.hgreene624/domain-techstack-dns-osint)
+- [![PDF Table Extractor MCP connector](https://glama.ai/mcp/connectors/io.github.hgreene624/pdf-table-json/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.hgreene624/pdf-table-json) — [PDF Table Extractor to JSON, CSV & Markdown MCP](https://glama.ai/mcp/connectors/io.github.hgreene624/pdf-table-json)
+- [![KYB & OFAC Sanctions MCP connector](https://glama.ai/mcp/connectors/io.github.hgreene624/transatlantic-kyb-sanctions/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.hgreene624/transatlantic-kyb-sanctions) — [KYB Company Registry, GLEIF LEI & OFAC Sanctions MCP](https://glama.ai/mcp/connectors/io.github.hgreene624/transatlantic-kyb-sanctions)
+- [![USPTO & EPO Patent Search MCP connector](https://glama.ai/mcp/connectors/io.github.hgreene624/uspto-epo-patent-ip-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.hgreene624/uspto-epo-patent-ip-mcp) — [USPTO & EPO Patent Search & IP Litigation MCP](https://glama.ai/mcp/connectors/io.github.hgreene624/uspto-epo-patent-ip-mcp)
 
 ## Connect in 30 Seconds (Cursor, Claude Code, Windsurf)
 
