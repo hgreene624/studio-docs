@@ -27,9 +27,10 @@ Short looping demos using each Actor's documented sample output (illustrative, n
 
 100% Pure Atlassian Forge (`Runs on Atlassian` eligible, zero external egress, free for 1–10 users):
 
-- **Diagram-as-Code Studio (Confluence Cloud):** Zero-egress Mermaid v11, PlantUML subset, and D2 Lite diagram studio + LLM Markdown/ZIP/DOCX space export. [Privacy Policy](./atlassian/diagram-markdown-studio/privacy.html)
+- **Diagram-as-Code Studio (Confluence Cloud):** Zero-egress Mermaid v11, PlantUML subset, and D2 Lite diagram studio + bulk Confluence-to-Markdown/ZIP/DOCX export for Rovo, Claude, and Cursor. [Privacy Policy](./atlassian/diagram-markdown-studio/privacy.html)
 - **Rovo & AI Readiness Guard (Confluence & Jira Cloud):** Zero-egress pre-Rovo secret, PII, permission, and prompt-injection readiness scanner. [Privacy Policy](./atlassian/rovo-ai-readiness-guard/privacy.html)
-- **Support & Security:** [Support Portal & SLA](./atlassian/support/)
+- **Interactive Pre-Flight Tool:** [Rovo & AI Readiness Exposure Calculator + Zero-Upload Sample Scanner](./atlassian/rovo-readiness-calculator/) — 100% client-side risk calculator, 12-item CISO checklist, annual cost comparison, and offline browser detector.
+- **Enterprise Procurement & Security:** [Enterprise Trust Center & CAIQ-Lite Packet](./atlassian/trust/) (exact Forge OAuth scopes + 25 InfoSec Q&As) | [Support Portal & SLA](./atlassian/support/)
 
 ## Odoo 19 & 20 Enterprise Security Modules (Vendor ID `971100`)
 

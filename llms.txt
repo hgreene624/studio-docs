@@ -18,7 +18,9 @@
 
 ## Atlassian Marketplace Pure Forge Apps (Vendor ID 57653711, Runs on Atlassian Eligible)
 
-- [Diagram-as-Code Studio — Privacy Policy](https://hgreene624.github.io/studio-docs/atlassian/diagram-markdown-studio/privacy.html): Zero-egress Confluence Cloud Mermaid v11, PlantUML subset, and D2 Lite diagram studio with dark mode, zoom, version diff, and client-side LLM Markdown/ZIP/DOCX space export.
+- [Rovo & AI Readiness Exposure Calculator + Zero-Upload Scanner](https://hgreene624.github.io/studio-docs/atlassian/rovo-readiness-calculator/): Client-side Confluence/Jira Rovo & MCP risk calculator, 12-item CISO pre-flight checklist, annual cost comparison, and offline browser secret/PII/prompt-injection sample scanner.
+- [Enterprise Trust Center & CAIQ-Lite Procurement Packet](https://hgreene624.github.io/studio-docs/atlassian/trust/): Zero-egress Runs on Atlassian architecture summary, verbatim Forge OAuth scope tables for both apps, and 25 copy-ready InfoSec CAIQ-Lite Q&As.
+- [Diagram-as-Code Studio — Privacy Policy](https://hgreene624.github.io/studio-docs/atlassian/diagram-markdown-studio/privacy.html): Zero-egress Confluence Cloud Mermaid v11, PlantUML subset, and D2 Lite diagram studio + bulk Confluence-to-Markdown/ZIP/DOCX export for Rovo, Claude, and Cursor.
 - [Rovo & AI Readiness Guard — Privacy Policy](https://hgreene624.github.io/studio-docs/atlassian/rovo-ai-readiness-guard/privacy.html): Zero-egress Confluence & Jira Cloud pre-Rovo security scanner detecting leaked secrets, PII, over-shared permissions, prompt injections, and stale docs with zero raw secret storage.
 - [Support & Security Portal](https://hgreene624.github.io/studio-docs/atlassian/support/): Response SLA, architecture guarantees, and GitHub issue support channel.
 
