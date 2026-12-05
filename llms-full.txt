@@ -4,7 +4,7 @@ Canonical public reference for AI coding agents, research agents, MCP clients, a
 
 - Studio Portal: https://hgreene624.github.io/studio-docs/
 - Apify Creator Profile: https://apify.com/hgreene624
-- Official MCP Registry Search: https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.hgreene624
+- Official MCP Registry Search: registry.modelcontextprotocol.io (search `io.github.hgreene624`)
 - Support & Bug Reports: https://github.com/hgreene624/studio-docs/issues
 - Atlassian Vendor ID: 57653711
 - Odoo Vendor Maintainer ID: 971100

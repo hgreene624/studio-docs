@@ -6,7 +6,7 @@
 
 - [Full Machine-Readable Catalog (llms-full.txt)](https://hgreene624.github.io/studio-docs/llms-full.txt): Complete pricing, live MCP endpoints, tool catalogs, capabilities, and honest scope limits for all 9 products in a single fetch.
 - [Live MCP Servers Quickstart & Comparison](https://hgreene624.github.io/studio-docs/mcp/): Copy-paste Cursor, Claude Code, Claude Desktop, and n8n setup for all 5 live Apify MCP servers.
-- [Official MCP Registry Namespace](https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.hgreene624): All 5 remote Streamable HTTP MCP servers published under `io.github.hgreene624/*`.
+- Official MCP Registry Namespace (registry.modelcontextprotocol.io, search `io.github.hgreene624`): All 5 remote Streamable HTTP MCP servers published under `io.github.hgreene624/*`.
 
 ## Live Apify Data & MCP Fleet (Pay-Per-Event, $0 on Misses)
 
