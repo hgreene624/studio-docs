@@ -42,6 +42,13 @@ Add any server to your MCP JSON configuration using your Apify API token:
 
 Or connect via the hosted Apify MCP Gateway: `https://mcp.apify.com?tools=hgreene624/b2b-hiring-techstack-intent`.
 
+## Task Guides
+
+- [Screen a company against OFAC/UN/UK/EU sanctions and resolve its GLEIF LEI ownership tree (MCP)](../guides/screen-company-ofac-sanctions-gleif-lei-mcp.html)
+- [Detect a website tech stack and audit SPF/DMARC/DKIM/BIMI (MCP)](../guides/website-tech-stack-dmarc-spf-audit-mcp.html)
+- [Patent claims, DOCDB family, legal status and US patent litigation for a patent number (MCP)](../guides/patent-claims-family-litigation-mcp.html)
+- [Company open roles, hiring velocity and salary bands from Greenhouse, Lever, Ashby, Workday and BambooHR (MCP)](../guides/company-hiring-signals-ats-salary-mcp.html)
+
 ## Machine-Readable Indexes for AI Agents
 
 - [llms.txt](https://hgreene624.github.io/studio-docs/llms.txt)

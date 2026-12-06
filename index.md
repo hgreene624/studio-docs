@@ -2,7 +2,7 @@
 
 Independent software studio building B2B intelligence APIs, Streamable HTTP MCP servers, zero-egress Atlassian Forge apps, and enterprise security modules for Odoo 19 and 20.
 
-For AI agents and automated tools: [llms.txt](./llms.txt) | [llms-full.txt](./llms-full.txt) | [MCP Quickstart](./mcp/)
+For AI agents and automated tools: [llms.txt](./llms.txt) | [llms-full.txt](./llms-full.txt) | [MCP Quickstart](./mcp/) | [Task Guides](./guides/)
 
 ## Apify Data & MCP Fleet (Live & Public)
 
