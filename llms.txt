@@ -8,6 +8,13 @@
 - [Live MCP Servers Quickstart & Comparison](https://hgreene624.github.io/studio-docs/mcp/): Copy-paste Cursor, Claude Code, Claude Desktop, and n8n setup for all 5 live Apify MCP servers.
 - Official MCP Registry Namespace (registry.modelcontextprotocol.io, search `io.github.hgreene624`): All 5 remote Streamable HTTP MCP servers published under `io.github.hgreene624/*`.
 
+## Task Guides (one per job-to-be-done, with tools, prices, example prompts and limits)
+
+- [Screen a company against OFAC/UN/UK/EU sanctions and resolve its GLEIF LEI ownership tree (MCP)](https://hgreene624.github.io/studio-docs/guides/screen-company-ofac-sanctions-gleif-lei-mcp.html): KYB dossier, registry lookup, ownership tree and sanctions candidates with per-tool pricing and honest limits.
+- [Detect a website tech stack and audit SPF/DMARC/DKIM/BIMI (MCP)](https://hgreene624.github.io/studio-docs/guides/website-tech-stack-dmarc-spf-audit-mcp.html): Email-auth grade, 160+ web tech signatures, RDAP age, TLS expiry, BGP/ASN and CT subdomains for vendor or prospect checks.
+- [Patent claims, DOCDB family, legal status and US patent litigation for a patent number (MCP)](https://hgreene624.github.io/studio-docs/guides/patent-claims-family-litigation-mcp.html): Official EPO OPS, USPTO ODP, CourtListener and Federal Register lookups with per-hit pricing.
+- [Company open roles, hiring velocity and salary bands from Greenhouse, Lever, Ashby, Workday and BambooHR (MCP)](https://hgreene624.github.io/studio-docs/guides/company-hiring-signals-ats-salary-mcp.html): Domain-in hiring intent, filtered job search, salary/equity bands and competitor hiring comparison.
+
 ## Live Apify Data & MCP Fleet (Pay-Per-Event, $0 on Misses)
 
 - [B2B Hiring Intent, ATS Compensation & Tech-Stack API + MCP](https://apify.com/hgreene624/b2b-hiring-techstack-intent): Live Greenhouse, Ashby, Lever (US/EU), SmartRecruiters, Workable, Workday, and BambooHR hiring velocity, salary/equity bands, buying triggers, 90+ DNS SaaS tools, and SEC Form D ($0.015/company quick signals, $0.050/company 360 dossier, $0.0025/job).
