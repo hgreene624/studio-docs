@@ -1,6 +1,6 @@
 # Holden Greene — Software Studio
 
-> Independent software studio building structured B2B intelligence APIs, Streamable HTTP MCP servers on Apify, zero-egress Pure Forge apps for Atlassian Cloud, and enterprise security modules for Odoo 19 and 20.
+> Independent software studio building structured B2B intelligence APIs, Streamable HTTP MCP servers on Apify, zero-egress Pure Forge apps for Atlassian Cloud, and MCP and security modules for Odoo 17, 18, 19 and 20.
 
 ## Agent & Machine-Readable Index
 
@@ -13,6 +13,7 @@
 - [Screen a company against OFAC/UN/UK/EU sanctions and resolve its GLEIF LEI ownership tree (MCP)](https://hgreene624.github.io/studio-docs/guides/screen-company-ofac-sanctions-gleif-lei-mcp.html): KYB dossier, registry lookup, ownership tree and sanctions candidates with per-tool pricing and honest limits.
 - [Detect a website tech stack and audit SPF/DMARC/DKIM/BIMI (MCP)](https://hgreene624.github.io/studio-docs/guides/website-tech-stack-dmarc-spf-audit-mcp.html): Email-auth grade, 160+ web tech signatures, RDAP age, TLS expiry, BGP/ASN and CT subdomains for vendor or prospect checks.
 - [Patent claims, DOCDB family, legal status and US patent litigation for a patent number (MCP)](https://hgreene624.github.io/studio-docs/guides/patent-claims-family-litigation-mcp.html): Official EPO OPS, USPTO ODP, CourtListener and Federal Register lookups with per-hit pricing.
+- [Connect Claude, Cursor or ChatGPT to Odoo 17, 18, 19 or 20 with an MCP server](https://hgreene624.github.io/studio-docs/guides/connect-claude-cursor-to-odoo-mcp-server.html): Free LGPL-3 read-only Odoo MCP server (3 tools, native ACLs) or the $129 Security Guard (14 tools, PII masking, write approvals, rollback, audit log). Odoo.sh and self-hosted only.
 - [Company open roles, hiring velocity and salary bands from Greenhouse, Lever, Ashby, Workday and BambooHR (MCP)](https://hgreene624.github.io/studio-docs/guides/company-hiring-signals-ats-salary-mcp.html): Domain-in hiring intent, filtered job search, salary/equity bands and competitor hiring comparison.
 
 ## Live Apify Data & MCP Fleet (Pay-Per-Event, $0 on Misses)
@@ -31,7 +32,8 @@
 - [Rovo & AI Readiness Guard — Privacy Policy](https://hgreene624.github.io/studio-docs/atlassian/rovo-ai-readiness-guard/privacy.html): Zero-egress Confluence & Jira Cloud pre-Rovo security scanner detecting leaked secrets, PII, over-shared permissions, prompt injections, and stale docs with zero raw secret storage.
 - [Support & Security Portal](https://hgreene624.github.io/studio-docs/atlassian/support/): Response SLA, architecture guarantees, and GitHub issue support channel.
 
-## Odoo 19 & 20 Enterprise Security Modules (Vendor ID 971100, Odoo.sh & Self-Hosted Only)
+## Odoo MCP & Security Modules (Vendor ID 971100, Odoo.sh & Self-Hosted Only)
 
-- **Odoo MCP Guard (`odoo_mcp_guard`):** Native Odoo 19 and 20 Model Context Protocol server with read-only presets, one-time API keys, automatic PII redaction, two-person write approval queue, rollback, and hash-chained audit logs ($129 one-time; Odoo.sh and Self-Hosted only, not Odoo Online SaaS).
-- **Company Access Guard (`company_access_guard`):** Per-subsidiary multi-company access matrix, field/CRUD restrictions, effective-access intersection diagnostics, and staging-to-production JSON sync with zero warm-cache SQL overhead ($129 one-time; Odoo.sh and Self-Hosted only, not Odoo Online SaaS).
+- **Odoo MCP Server, Free Read-Only (`odoo_mcp_basic`):** Free LGPL-3 Streamable HTTP MCP server at `/api/mcp/v1` for Odoo 17.0, 18.0, 19.0 and 20.0. Authenticates with standard Odoo user API keys, honors native ACLs and record rules, exposes 3 read-only tools (`odoo_list_models`, `odoo_search_read`, `odoo_get_record`). [Odoo Apps Store](https://apps.odoo.com/apps/modules/18.0/odoo_mcp_basic)
+- **Odoo MCP Guard (`odoo_mcp_guard`):** Native Odoo 17, 18, 19 and 20 Model Context Protocol server with read-only presets, one-time API keys, automatic PII redaction, two-person write approval queue, rollback, and hash-chained audit logs ($129 one-time; Odoo 17.0-20.0; Odoo.sh and Self-Hosted only, not Odoo Online SaaS). [Odoo Apps Store](https://apps.odoo.com/apps/modules/18.0/odoo_mcp_guard)
+- **Company Access Guard (`company_access_guard`):** Per-subsidiary multi-company access matrix, field/CRUD restrictions, effective-access intersection diagnostics, and staging-to-production JSON sync with zero warm-cache SQL overhead ($129 one-time; Odoo 19.0 and 20.0; Odoo.sh and Self-Hosted only, not Odoo Online SaaS).

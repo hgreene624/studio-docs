@@ -48,6 +48,7 @@ Or connect via the hosted Apify MCP Gateway: `https://mcp.apify.com?tools=hgreen
 - [Detect a website tech stack and audit SPF/DMARC/DKIM/BIMI (MCP)](../guides/website-tech-stack-dmarc-spf-audit-mcp.html)
 - [Patent claims, DOCDB family, legal status and US patent litigation for a patent number (MCP)](../guides/patent-claims-family-litigation-mcp.html)
 - [Company open roles, hiring velocity and salary bands from Greenhouse, Lever, Ashby, Workday and BambooHR (MCP)](../guides/company-hiring-signals-ats-salary-mcp.html)
+- [Connect Claude, Cursor or ChatGPT to Odoo 17, 18, 19 or 20 with an MCP server](../guides/connect-claude-cursor-to-odoo-mcp-server.html)
 
 ## Machine-Readable Indexes for AI Agents
 

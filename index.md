@@ -1,6 +1,6 @@
 # Holden Greene — Software Studio
 
-Independent software studio building B2B intelligence APIs, Streamable HTTP MCP servers, zero-egress Atlassian Forge apps, and enterprise security modules for Odoo 19 and 20.
+Independent software studio building B2B intelligence APIs, Streamable HTTP MCP servers, zero-egress Atlassian Forge apps, and MCP and security modules for Odoo 17, 18, 19 and 20.
 
 For AI agents and automated tools: [llms.txt](./llms.txt) | [llms-full.txt](./llms-full.txt) | [MCP Quickstart](./mcp/) | [Task Guides](./guides/)
 
@@ -32,9 +32,10 @@ Short looping demos using each Actor's documented sample output (illustrative, n
 - **Interactive Pre-Flight Tool:** [Rovo & AI Readiness Exposure Calculator + Zero-Upload Sample Scanner](./atlassian/rovo-readiness-calculator/) — 100% client-side risk calculator, 12-item CISO checklist, annual cost comparison, and offline browser detector.
 - **Enterprise Procurement & Security:** [Enterprise Trust Center & CAIQ-Lite Packet](./atlassian/trust/) (exact Forge OAuth scopes + 25 InfoSec Q&As) | [Support Portal & SLA](./atlassian/support/)
 
-## Odoo 19 & 20 Enterprise Security Modules (Vendor ID `971100`)
+## Odoo MCP & Security Modules (Vendor ID `971100`)
 
 Zero-pip clean-room modules live on the Odoo Apps Store for **Odoo.sh and Self-Hosted / On-Premise** deployments:
 
-- **Odoo MCP Security Guard (`odoo_mcp_guard`):** Native Odoo 19 and 20 MCP server with read-only presets, one-time API keys, PII shield, two-person write approval queue, rollback, and hash-chained audit logs. Live on Odoo Apps Store: [Odoo 19.0](https://apps.odoo.com/apps/modules/19.0/odoo_mcp_guard) | [Odoo 20.0](https://apps.odoo.com/apps/modules/20.0/odoo_mcp_guard)
+- **Odoo MCP Server, Free Read-Only (`odoo_mcp_basic`):** Free LGPL-3 MCP server for Claude, Cursor and ChatGPT using native Odoo API keys and permissions. [Odoo 17.0](https://apps.odoo.com/apps/modules/17.0/odoo_mcp_basic) | [Odoo 18.0](https://apps.odoo.com/apps/modules/18.0/odoo_mcp_basic) | [Odoo 19.0](https://apps.odoo.com/apps/modules/19.0/odoo_mcp_basic) | [Odoo 20.0](https://apps.odoo.com/apps/modules/20.0/odoo_mcp_basic) · [Setup guide](./guides/connect-claude-cursor-to-odoo-mcp-server.html)
+- **Odoo MCP Security Guard (`odoo_mcp_guard`):** Native Odoo MCP server with read-only presets, one-time API keys, PII shield, two-person write approval queue, rollback, and hash-chained audit logs. Live on Odoo Apps Store: [Odoo 17.0](https://apps.odoo.com/apps/modules/17.0/odoo_mcp_guard) | [Odoo 18.0](https://apps.odoo.com/apps/modules/18.0/odoo_mcp_guard) | [Odoo 19.0](https://apps.odoo.com/apps/modules/19.0/odoo_mcp_guard) | [Odoo 20.0](https://apps.odoo.com/apps/modules/20.0/odoo_mcp_guard)
 - **Company Access Guard (`company_access_guard`):** Multi-company access matrix, field/CRUD restrictions, effective-access intersection diagnostics, and staging-to-production JSON sync. Live on Odoo Apps Store: [Odoo 19.0](https://apps.odoo.com/apps/modules/19.0/company_access_guard) | [Odoo 20.0](https://apps.odoo.com/apps/modules/20.0/company_access_guard)
