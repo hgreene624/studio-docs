@@ -61,6 +61,7 @@ Hosted Apify MCP Gateway alternative for any server below:
 - **Official MCP Registry ID:** `io.github.hgreene624/pdf-table-json`
 - **Pricing (Pay-Per-Event):** `$0.005`/PDF document + `$0.001`/digital text page extracted, `$0.005`/scanned page extracted via built-in local OCR ($0 when `ocr_mode: "off"` or when OCR fails), `$0.010` warm MCP/REST call + per-page fee.
 - **Scanned PDFs:** `ocr_mode: "auto"` (default) detects image-only pages and runs local CPU RapidOCR ONNX (Apache-2.0) inside the worker; no vision LLM and no third-party OCR API, so documents never leave the run. `ocr_mode: "force"` OCRs every page; `ocr_mode: "off"` skips scanned pages at `$0`. Output reports `ocr_used` and `ocr_pages_count`.
+- **Task guide:** https://hgreene624.github.io/studio-docs/guides/extract-pdf-tables-to-json-csv-mcp.html
 - **Honest Limits:** OCR accuracy depends on scan quality; low-resolution or handwritten scans may return partial text. Explicit `PAGES_TRUNCATED_BY_CAP` warning emitted whenever `max_pages_per_pdf` truncates a file.
 
 ### 4. Transatlantic KYB, LEI Ownership & Sanctions Screening API + MCP
