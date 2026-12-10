@@ -15,6 +15,7 @@
 - [Patent claims, DOCDB family, legal status and US patent litigation for a patent number (MCP)](https://hgreene624.github.io/studio-docs/guides/patent-claims-family-litigation-mcp.html): Official EPO OPS, USPTO ODP, CourtListener and Federal Register lookups with per-hit pricing.
 - [Connect Claude, Cursor or ChatGPT to Odoo 17, 18, 19 or 20 with an MCP server](https://hgreene624.github.io/studio-docs/guides/connect-claude-cursor-to-odoo-mcp-server.html): Free LGPL-3 read-only Odoo MCP server (3 tools, native ACLs) or the $129 Security Guard (14 tools, PII masking, write approvals, rollback, audit log). Odoo.sh and self-hosted only.
 - [Company open roles, hiring velocity and salary bands from Greenhouse, Lever, Ashby, Workday and BambooHR (MCP)](https://hgreene624.github.io/studio-docs/guides/company-hiring-signals-ats-salary-mcp.html): Domain-in hiring intent, filtered job search, salary/equity bands and competitor hiring comparison.
+- [Extract tables from a PDF (digital or scanned) to JSON, CSV or Markdown from an AI agent (MCP)](https://hgreene624.github.io/studio-docs/guides/extract-pdf-tables-to-json-csv-mcp.html): Zero-LLM table extraction with merged cells, multi-page stitching, formula-safe CSV and built-in local OCR for scanned pages; $0.010 per MCP call + $0.001 per digital page.
 
 ## Live Apify Data & MCP Fleet (Pay-Per-Event, $0 on Misses)
 
